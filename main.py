@@ -1,3 +1,4 @@
+# Kiloan Quiet Meridian FX sandbox entrypoint.
 import os, shutil
 src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "PREDICTED.json")
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
